@@ -24,4 +24,4 @@
 请点击下方链接前往 Releases 页面下载最新版本软件：
 
 👉 [下载 photo-logo v1.0.0](https://github.com/Digital-Ark-Lab/photo-logo/releases/tag/v1.0.0)
-```
+
